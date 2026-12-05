@@ -10,6 +10,13 @@ return {
                 return { { "<!-- " }, { " -->" } }
               end,
             },
+            ["["] = {
+              add = function()
+                return { "[[", "]]" }
+              end,
+              find = "%[%[.-%]%]",
+              delete = "^(%[%[)().-(%]%])()$",
+            },
             ["="] = {
               add = function()
                 return { "==", "==" }
@@ -17,6 +24,7 @@ return {
               find = "%[%[.-%]%]",
               delete = "^(%[%[)().-(%]%])()$",
             },
+
           },
         })
     end
