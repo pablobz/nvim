@@ -1,4 +1,4 @@
-return {
+<!-- return {
   "vimwiki/vimwiki",
   init = function()
     vim.g.vimwiki_conceallevel = 0
@@ -11,4 +11,4 @@ return {
       },
     }
   end,
-}
+}-->

@@ -5,9 +5,14 @@ return {
     config = function()
         require("nvim-surround").setup({
           surrounds = {
-            ["["] = {
+            ["!"] = {
               add = function()
-                return { "[[", "]]" }
+                return { { "<!-- " }, { " -->" } }
+              end,
+            },
+            ["="] = {
+              add = function()
+                return { "==", "==" }
               end,
               find = "%[%[.-%]%]",
               delete = "^(%[%[)().-(%]%])()$",
