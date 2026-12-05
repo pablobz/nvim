@@ -12,10 +12,7 @@ return {
     })
 
     require("render-markdown").setup({
-      heading = { signs = { '󰼏 ', '󰎨 ' } },
-      heading = { icons = false },
-      heading = { width = 'block' },
-      heading = { position = 'inline' },
+      heading = { position = 'inline', display = 'block' },
 
       render_modes = true,
 
