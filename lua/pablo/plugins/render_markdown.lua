@@ -12,7 +12,7 @@ return {
     })
 
     require("render-markdown").setup({
-      heading = { position = 'inline', display = 'block' },
+      heading = { enabled = false },
 
       render_modes = true,
 
